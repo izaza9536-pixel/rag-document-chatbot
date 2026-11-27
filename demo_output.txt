@@ -1,0 +1,36 @@
+========================================================================
+AI DOCUMENT CHATBOT - RAG DEMO
+Knowledge base: TechNova Store FAQ (fictional sample company)
+Documents loaded: 12 paragraphs
+Retrieval: TF-IDF + cosine similarity (scikit-learn)
+========================================================================
+
+--- Question 1 ---
+Customer: How long does standard delivery take and what does it cost?
+Matched document score: 0.14
+Chatbot: TechNova Store ships all orders within 2 business days. Standard delivery takes 3 to 5 working days and costs $4.99, while express delivery takes 1 to 2 working days and costs $12.99. Orders over $75 qualify for free standard shipping. We currently deliver to the United States, Canada, the United Kingdom, and Pakistan.
+
+--- Question 2 ---
+Customer: Can I return a product if I change my mind?
+Matched document score: 0.18
+Chatbot: You can return any unused product within 30 days of delivery for a full refund. Items must be in their original packaging with all accessories included. To start a return, open the Orders page in your account, select the item, and print the prepaid return label. Refunds are processed to your original payment method within 5 to 7 business days after we receive the item.
+
+--- Question 3 ---
+Customer: What does the product warranty cover?
+Matched document score: 0.31
+Chatbot: Every TechNova product includes a 2-year warranty that covers manufacturing defects and hardware failures. The warranty does not cover accidental damage, water damage, or unauthorized repairs. To claim warranty service, contact support with your order number and a short description of the problem, and we will arrange a free repair or replacement.
+
+--- Question 4 ---
+Customer: How can I reset my account password?
+Matched document score: 0.37
+Chatbot: If you forget your account password, click "Forgot password" on the sign-in page and we will email you a reset link within a few minutes. The reset link is valid for 60 minutes. If you do not receive the email, check your spam folder or contact support and we will verify your identity and unlock your account manually.
+
+--- Question 5 ---
+Customer: How do I track my order?
+Matched document score: 0.24
+Chatbot: To track your order, sign in to your account and open the Orders page, where every order shows live tracking status and the courier name. You will also receive tracking updates by email and SMS at each step: packed, shipped, out for delivery, and delivered. If tracking shows no movement for more than 3 days, contact support and we will investigate with the courier.
+
+========================================================================
+Demo finished. Every answer above was copied from the single
+best-matching document - the chatbot invents nothing.
+========================================================================

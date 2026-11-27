@@ -1,0 +1,12 @@
+# --- Runnable demo (rag_demo.py) - no API key needed ---
+scikit-learn>=1.3
+
+# --- Production version (rag_chatbot_langchain.py) - needs an OpenAI API key ---
+langchain>=0.3
+langchain-community>=0.3
+langchain-openai>=0.2
+langchain-text-splitters>=0.3
+langgraph>=0.2
+faiss-cpu>=1.8
+pypdf>=4.0
+python-dotenv>=1.0
